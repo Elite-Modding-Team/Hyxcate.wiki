@@ -44,7 +44,7 @@ Or [Tinkers' Antique](https://www.curseforge.com/minecraft/mc-mods/tinkers-antiq
 | Tektite       | 375        | Alien, Supercharge       |
 
 ## Bow Materials
-- **Bow Parts** apply to ranged weapons such as shortbows, longbows and crossbows.
+- **Bow Parts** are applied to ranged weapons such as shortbows, longbows and crossbows.
 - **Arrow Shaft** applies to ammunition such as arrows and bolts.
 
 ### Bow Parts
@@ -58,7 +58,7 @@ Or [Tinkers' Antique](https://www.curseforge.com/minecraft/mc-mods/tinkers-antiq
 | Tektite       | 1.54       | 1.65            | 9.5          | Alien, Supercharge       |
 
 ### Arrow Shaft
-| Material | Modifier | Bonus Ammo | Traits  |
+| Material | Modifier | Bonus Ammo | Traits   |
 |:--------:|:--------:|:----------:|:--------:|
 | Starry   | 0.8      | 5          | Endspeed |
 
