@@ -1,4 +1,4 @@
-Or [Tinkers' Antique](https://www.curseforge.com/minecraft/mc-mods/tinkers-antique), if you are using the fork. This is a detailed overview of the new materials and traits introduced by Hyxcate.
+Or [Tinkers' Antique](https://www.curseforge.com/minecraft/mc-mods/tinkers-antique), if you are using the fork. This is a detailed overview of the new materials, tool materials, bow materials and tool traits introduced by Hyxcate.
 
 ## Materials
 | Material      | Item                | Must be casted? | Casting Temperature |
