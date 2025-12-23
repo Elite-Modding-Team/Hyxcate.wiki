@@ -1,4 +1,4 @@
-You can use these commands for testing, debugging or modpack making.
+You can use these commands for testing, debugging and modpack making.
 
 ## /nyxforce
 This command forces a specific event to trigger on the next day or night, you can also use the `/time` command to instantly skip to day or night and trigger the event much quicker. `EVENT` is the id of the event itself, you can see a list of the ids below.
