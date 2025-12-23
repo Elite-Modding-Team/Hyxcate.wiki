@@ -1,6 +1,8 @@
 Or [Tinkers' Antique](https://www.curseforge.com/minecraft/mc-mods/tinkers-antique), if you are using the fork. This is a detailed overview of the new materials and traits introduced by Hyxcate.
 
-## Materials
+## Tool Materials
+Applies to majority of tools.
+
 ### Head Parts
 | Material      | Durability | Mining Level | Mining Speed | Attack | Traits                       |
 |:-------------:|:----------:|:------------:|:------------:|:------:|:----------------------------:|
@@ -30,3 +32,16 @@ Or [Tinkers' Antique](https://www.curseforge.com/minecraft/mc-mods/tinkers-antiq
 | Meteorite     | 350        | Alien, Magnetic          |
 | Starry        | 80         | Alien                    |
 | Tektite       | 375        | Alien, Supercharge       |
+
+## Bow Materials
+Applies to ranged weapons like shortbows, longbows and crossbows.
+
+### Bow Parts
+| Material      | Drawspeed | Range Multiplier | Bonus Damage | Traits                   |
+|:-------------:|:----------:|:---------------:|:------------:|:------------------------:|
+| Cyber Crystal | 1.54       | 1.7             | 10           | Alien, Supercharge       |
+| Frezarite     | 1.54       | 1.6             | 9            | Alien, Frezarite's Bane  |
+| Kreknorite    | 1.54       | 1.6             | 9            | Alien, Kreknorite's Bane |
+| Meteorite     | 2          | 1.5             | 8            | Alien, Magnetic          |
+| Starry        | 1.33       | 2               | 0            | Alien                    |
+| Tektite       | 1.54       | 1.65            | 9.5          | Alien, Supercharge       |
