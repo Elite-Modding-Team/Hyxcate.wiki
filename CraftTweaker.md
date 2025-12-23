@@ -1,8 +1,6 @@
-Allows detection of lunar and solar events.
-
 ## IWorld Expansion
 
-You can call these methods on an IWorld instance:
+Allows detection of lunar and solar events. You can call these methods on an IWorld instance:
 
 | Method                         | Description                                 |
 |--------------------------------|---------------------------------------------|
