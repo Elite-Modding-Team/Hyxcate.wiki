@@ -34,7 +34,7 @@ Armor Parts are applied to armor.
 | Tektite       | 18         | Alien, Supercharge       |
 
 ## Traits
-Armor traits are different from tool traits and do not apply to tools! Traits from Tinkers' Construct / Tinkers' Antique (**Alien** and **Magnetic**) will not be listed as they are already documented in other areas.
+Armor traits are different from tool traits and do not apply to tools! Traits from Construct's Armory / Antique Armory (**Alien** and **Magnetic**) will not be listed as they are already documented in other areas.
 
 | Trait             | Description                                                                                                                   |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------------:|
