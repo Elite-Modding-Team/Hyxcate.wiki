@@ -25,7 +25,7 @@ This command forces a specific meteor to crash on your world. Be careful when us
 - `X` and `Z` are the coordinate values of where the meteor will land (int).
 - `SIZE` will be the size of the meteor. The higher the number, the bigger it will be (int).
 - `TYPE` is the meteor variant, you can see the list of what number corresponds to what variant below (int).
-- `HOMING` is if you want the meteor to spawn right above you (true/false).
+- `HOMING` controls the ability for the meteor to spawn right above you (true/false).
 ```groovy
 /nyxmeteor X Z SIZE TYPE HOMING
 ```
