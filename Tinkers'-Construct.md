@@ -71,5 +71,5 @@ Traits from Tinkers' Construct / Tinkers' Antique (**Alien**, **Endspeed** and *
 | Frezarite's Bane  | Each hit will deal 4 seconds of **Deep Freeze**. Subsequent hits will increase the modifier level.            |
 | Gleaming          | Affected tool will deal +40% overall damage but will decrease the less health the user has.                   |
 | Kreknorite's Bane | Each hit will deal 4 seconds of **Inferno**. Subsequent hits will increase the modifier level.                |
-| Stunlock          | Hit targets have a 15% chance to be inflicted with Paralysis.                                                 |
+| Stunlock          | Hit targets have a 15% chance to be inflicted with **Paralysis**.                                             |
 | Supercharge       | Affected tool has a 10% chance to charge the user with Haste III whenever it hits a target or breaks a block. |
