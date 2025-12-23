@@ -23,7 +23,7 @@ This will undo the upcoming event instead in case you end up changing your mind.
 ## /nyxmeteor
 This command forces a specific meteor to crash on your world. Be careful when using this command outside of Creative as the meteor explosions can easily kill you.
 - `X` and `Z` are the coordinate values of where the meteor will land (int).
-- `SIZE` will be the size of our meteor. The higher the number, the bigger it will be (int).
+- `SIZE` will be the size of the meteor. The higher the number, the bigger it will be (int).
 - `TYPE` is the meteor variant, you can see the list of what number corresponds to what variant below (int).
 - `HOMING` is if you want the meteor to spawn right above you (true/false).
 ```groovy
