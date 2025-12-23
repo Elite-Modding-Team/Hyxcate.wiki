@@ -1,7 +1,7 @@
 Or [Tinkers' Antique](https://www.curseforge.com/minecraft/mc-mods/tinkers-antique), if you are using the fork. This is a detailed overview of the new materials and traits introduced by Hyxcate.
 
 ## Tool Materials
-Applies to majority of tools.
+- **Head Parts**, **Handle Parts** and **Extra Parts** all apply to a majority of tools.
 
 ### Head Parts
 | Material      | Durability | Mining Level | Mining Speed | Attack | Traits                       |
@@ -34,7 +34,8 @@ Applies to majority of tools.
 | Tektite       | 375        | Alien, Supercharge       |
 
 ## Bow Materials
-Applies to ranged weapons like shortbows, longbows and crossbows.
+- **Bow Parts** apply to ranged weapons such as shortbows, longbows and crossbows.
+- **Arrow Shaft** applies to ammunition such as arrows and bolts.
 
 ### Bow Parts
 | Material      | Drawspeed | Range Multiplier | Bonus Damage | Traits                   |
@@ -45,3 +46,8 @@ Applies to ranged weapons like shortbows, longbows and crossbows.
 | Meteorite     | 2          | 1.5             | 8            | Alien, Magnetic          |
 | Starry        | 1.33       | 2               | 0            | Alien                    |
 | Tektite       | 1.54       | 1.65            | 9.5          | Alien, Supercharge       |
+
+### Arrow Shaft
+| Material | Modifier | Bonus Ammo | Traits  |
+|:--------:|:--------:|:----------:|:--------:|
+| Starry   | 0.8      | 5          | Endspeed |
