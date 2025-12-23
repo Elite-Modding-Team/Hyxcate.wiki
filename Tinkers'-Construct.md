@@ -65,11 +65,11 @@ Or [Tinkers' Antique](https://www.curseforge.com/minecraft/mc-mods/tinkers-antiq
 ## Traits
 Traits from Tinkers' Construct / Tinkers' Antique (**Alien**, **Endspeed** and **Magnetic**) will not be listed as they are already documented in other areas.
 
-| Trait             | Description                                                                                                   |
-|:-----------------:|:-------------------------------------------------------------------------------------------------------------:|
-| Feint             | Affected tool has a 20% chance to deal an additional +25% damage that will pierce through armor.              |
-| Frezarite's Bane  | Each hit will deal 4 seconds of **Deep Freeze**. Subsequent hits will increase the modifier level.            |
-| Gleaming          | Affected tool will deal +40% overall damage but will decrease the less health the user has.                   |
-| Kreknorite's Bane | Each hit will deal 4 seconds of **Inferno**. Subsequent hits will increase the modifier level.                |
-| Stunlock          | Hit targets have a 15% chance to be inflicted with **Paralysis**.                                             |
-| Supercharge       | Affected tool has a 10% chance to charge the user with Haste III whenever it hits a target or breaks a block. |
+| Trait             | Description                                                                                                                     |
+|:-----------------:|:-------------------------------------------------------------------------------------------------------------------------------:|
+| Feint             | Affected tool has a 20% chance to deal an additional +25% damage that will pierce through armor.                                |
+| Frezarite's Bane  | Each hit will deal 4 seconds of **Deep Freeze**. Subsequent hits will increase the modifier level.                              |
+| Gleaming          | Affected tool will deal +40% overall damage but will decrease the less health the user has.                                     |
+| Kreknorite's Bane | Each hit will deal 4 seconds of **Inferno**. Subsequent hits will increase the modifier level.                                  |
+| Stunlock          | Hit targets have a 15% chance to be inflicted with **Paralysis**.                                                               |
+| Supercharge       | Affected tool has a 10% chance to charge the user with **Haste III** for 5 seconds whenever it hits a target or breaks a block. |
