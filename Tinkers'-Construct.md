@@ -1,5 +1,15 @@
 Or [Tinkers' Antique](https://www.curseforge.com/minecraft/mc-mods/tinkers-antique), if you are using the fork. This is a detailed overview of the new materials and traits introduced by Hyxcate.
 
+## Materials
+| Material      | Item                | Must be casted? | Casting Temperature |
+|:-------------:|:-------------------:|:---------------:|:-------------------:|
+| Cyber Crystal | Cyber Crystal       | No              | -                   |
+| Frezarite     | Frezarite Ingot     | Yes             | 300°C               |
+| Kreknorite    | Kreknorite Ingot    | Yes             | 300°C               |
+| Meteorite     | Meteorite Ingot     | Yes             | 300°C               |
+| Starry        | Fallen Star         | No              | -                   |
+| Tektite       | Tektite Gem Cluster | No              | -                   |
+
 ## Tool Materials
 - **Head Parts**, **Handle Parts** and **Extra Parts** all apply to a majority of tools.
 
