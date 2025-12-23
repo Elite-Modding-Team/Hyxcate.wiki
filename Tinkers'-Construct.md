@@ -67,7 +67,7 @@ Traits from Tinkers' Construct / Tinkers' Antique (**Alien**, **Endspeed** and *
 
 | Trait             | Description                                                                                                   |
 |:-----------------:|:-------------------------------------------------------------------------------------------------------------:|
-| Feint             | Affected tool has a 20% chance to deal an additional +25% damage that will pierce through armor.              |
+| Astral Plating    | Affected tool has a 20% chance to deal an additional +25% damage that will pierce through armor.              |
 | Frezarite's Bane  | Each hit will deal 4 seconds of **Deep Freeze**. Subsequent hits will increase the modifier level.            |
 | Gleaming          | Affected tool will deal +40% overall damage but will decrease the less health the user has.                   |
 | Kreknorite's Bane | Each hit will deal 4 seconds of **Inferno**. Subsequent hits will increase the modifier level.                |
