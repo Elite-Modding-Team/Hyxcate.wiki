@@ -1,7 +1,7 @@
 Or [Antique Armory](https://www.curseforge.com/minecraft/mc-mods/antique-armory), if you are using the fork. This mainly lists the armor materials from Construct's Armory, for a more detailed overview of the materials, tool materials, bow materials and tool traits introduced by Hyxcate, see the **Tinkers' Construct** page instead.
 
 ## Armor Materials
-Armor Parts are applied to armor.
+**Core Parts**, **Plate Parts** and **Trim Parts** all apply to armor.
 
 ### Core Parts
 | Material | Durability | Defense | Traits                                   |
