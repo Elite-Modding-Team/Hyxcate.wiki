@@ -18,3 +18,6 @@ Hyxcate already has a far more stable Blood Moon event with similar features lik
 
 ## [Urkaz Moon Tools](https://www.curseforge.com/minecraft/mc-mods/urkaz-moon-tools)
 Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together.
+
+## [Accurate day/night-cycles Mod](https://www.curseforge.com/minecraft/mc-mods/time-speed-mod)
+Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together. Tweaks for celestial textures by that mod have no effect.
