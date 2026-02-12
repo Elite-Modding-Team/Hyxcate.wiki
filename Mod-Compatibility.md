@@ -1,5 +1,8 @@
 This is a list of known mods that have conflicts with Hyxcate with potential solutions.
 
+## [Accurate day/night-cycles Mod](https://www.curseforge.com/minecraft/mc-mods/time-speed-mod)
+Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together. Tweaks for celestial textures by that mod have no effect.
+
 ## [Advanced Darkness](https://www.curseforge.com/minecraft/mc-mods/advanced-darkness)
 In `config/Hyxcate.cfg`, adjust the `Lightmap Color` for all lunar events to much brighter colors.
 
@@ -16,11 +19,8 @@ Hyxcate events will never trigger on the same day the Horologium constellation (
 
 Hyxcate already has a far more stable Blood Moon event with similar features like higher monster spawns and special lighting.
 
-## [Urkaz Moon Tools](https://www.curseforge.com/minecraft/mc-mods/urkaz-moon-tools)
-Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together.
-
-## [Accurate day/night-cycles Mod](https://www.curseforge.com/minecraft/mc-mods/time-speed-mod)
-Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together. Tweaks for celestial textures by that mod have no effect.
-
 ## [PeacefulSurface](https://www.curseforge.com/minecraft/mc-mods/peacefulsurface)
 Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together. Spawn filtering functionality by that mod is disabled during active celestial events and mobs will spawn on the surface.
+
+## [Urkaz Moon Tools](https://www.curseforge.com/minecraft/mc-mods/urkaz-moon-tools)
+Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together.
