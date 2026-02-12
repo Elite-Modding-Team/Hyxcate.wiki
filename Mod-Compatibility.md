@@ -9,5 +9,12 @@ In `config/advRocketry/advancedRocketry.cfg`, make sure `overworldSkyOverride` i
 ## [Astral Sorcery](https://www.curseforge.com/minecraft/mc-mods/astral-sorcery)
 In `config/astralsorcery.cfg`, make sure dimensions affected by Hyxcate are in `weakSkyRenders`. Otherwise, the unique sun/moon textures and lightmaps will break.
 
+Hyxcate events will never trigger on the same day the Horologium constellation (Solar Eclipse) happens, there are no plans to change how this works.
+
+## [Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon)
+**INCOMPATIBLE**
+
+Hyxcate already has a far more stable Blood Moon event with similar features like higher monster spawns and special lighting.
+
 ## [Urkaz Moon Tools](https://www.curseforge.com/minecraft/mc-mods/urkaz-moon-tools)
-Hyxcate modifies a class in order to make this mod run with it, meaning it should work when both are installed.
+Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together.
