@@ -21,3 +21,6 @@ Hyxcate modifies a class in order to make this mod run with it, meaning that bot
 
 ## [Accurate day/night-cycles Mod](https://www.curseforge.com/minecraft/mc-mods/time-speed-mod)
 Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together. Tweaks for celestial textures by that mod have no effect.
+
+## [PeacefulSurface](https://www.curseforge.com/minecraft/mc-mods/peacefulsurface)
+Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together. Spawn filtering functionality by that mod is disabled during active celestial events and mobs will spawn on the surface.
