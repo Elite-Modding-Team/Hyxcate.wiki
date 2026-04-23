@@ -1,4 +1,4 @@
-This is a list of known mods that have conflicts with Hyxcate with potential solutions.
+This is a list regarding compatibility with Hyxcate and potential solutions.
 
 ## [Accurate Day/Night-Cycles Mod](https://www.curseforge.com/minecraft/mc-mods/time-speed-mod)
 Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together. Tweaks for celestial textures by that mod have no effect.
