@@ -19,6 +19,9 @@ Hyxcate events will never trigger on the same day the Horologium constellation (
 
 Hyxcate already has a far more stable Blood Moon event with similar features like higher monster spawns and special lighting.
 
+## [Cleanroom Loader](https://cleanroommc.com/wiki/end-user-guide/introduction)
+Fully compatible! [BareBones Template](https://www.curseforge.com/minecraft/modpacks/barebones-template-cleanroom) is highly recommended to install it.
+
 ## [Dyson Cube Project Refitted](https://www.curseforge.com/minecraft/mc-mods/dyson-cube-project-refitted)
 Fully compatible! EM Railguns will also be disabled during the Grim Eclipse. 
 
