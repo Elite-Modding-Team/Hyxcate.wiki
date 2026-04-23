@@ -19,6 +19,9 @@ Hyxcate events will never trigger on the same day the Horologium constellation (
 
 Hyxcate already has a far more stable Blood Moon event with similar features like higher monster spawns and special lighting.
 
+## [Dyson Cube Project Refitted](https://www.curseforge.com/minecraft/mc-mods/dyson-cube-project-refitted)
+Fully compatible! EM Railguns will also be disabled during the Grim Eclipse. 
+
 ## [PeacefulSurface](https://www.curseforge.com/minecraft/mc-mods/peacefulsurface)
 Hyxcate modifies a class in order to make this mod run with it, meaning that both mods should work together. Spawn filtering functionality by that mod is disabled during active celestial events and mobs will spawn on the surface.
 
