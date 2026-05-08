@@ -19,6 +19,11 @@ Hyxcate events will never trigger on the same day the Horologium constellation (
 
 Hyxcate already has a far more stable Blood Moon event with similar features like higher monster spawns and special lighting.
 
+## [Calm Down Zombie Guy](https://www.curseforge.com/minecraft/mc-mods/calm-down-zombie-guy)
+**INCOMPATIBLE**
+
+Known to break Blue Moon's peaceful spawning due to overwriting vanilla's spawn logic.
+
 ## [Cleanroom Loader](https://cleanroommc.com/wiki/end-user-guide/introduction)
 Fully compatible! [BareBones Template](https://www.curseforge.com/minecraft/modpacks/barebones-template-cleanroom) is highly recommended to install it.
 
