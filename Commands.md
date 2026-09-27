@@ -1,19 +1,17 @@
 You can use these commands for testing, debugging and modpack making.
 
-## /hyxcateforce | /hyxforce | /nyxforce
+## /hyxcateforce | /hyxforce
 This command forces a specific event to trigger on the next _applicable_ day or night (natural conditions still apply), you can also use the `/time` command to instantly skip to day or night and trigger the event much quicker.
 - `EVENT` is the id of the event itself, you can see a list of the ids below.
 ```groovy
 /hyxcateforce EVENT
 /hyxforce EVENT
-/nyxforce EVENT
 ```
 
 This will undo the upcoming event instead in case you end up changing your mind.
 ```groovy
 /hyxcateforce clear
 /hyxforce clear
-/nyxforce clear
 ```
 
 | EVENT        | Description              |
@@ -24,7 +22,7 @@ This will undo the upcoming event instead in case you end up changing your mind.
 | grim_eclipse | Day Event: Grim Eclipse  |
 | red_giant    | Day Event: Red Giant     |
 
-## /hyxcatemeteor | /hyxmeteor | /nyxmeteor
+## /hyxcatemeteor | /hyxmeteor
 This command forces a specific meteor to crash on your world. Be careful when using this command outside of Creative as the meteor explosions can easily kill you.
 - `X` and `Z` are the coordinate values of where the meteor will land (int).
 - `SIZE` will be the size of the meteor. The higher the number, the bigger it will be (int).
@@ -33,7 +31,6 @@ This command forces a specific meteor to crash on your world. Be careful when us
 ```groovy
 /hyxcatemeteor X Z SIZE TYPE HOMING
 /hyxmeteor X Z SIZE TYPE HOMING
-/nyxmeteor X Z SIZE TYPE HOMING
 ```
 
 | TYPE | Meteor Variant           |
